@@ -26,7 +26,7 @@ const About = () => {
             Hello, my name is{" "}
             <span className="text-orange-500 font-bold">Muh Arsyad Ramsi</span> (often called <span className="font-semibold text-slate-900 dark:text-white">Anca</span>).
             I am a passionate <span className="text-orange-500 font-bold">Fullstack Web Developer</span> and the <span className="text-orange-500 font-bold">Founder of Skillance.id</span>, based in Southeast Sulawesi.
-            Currently in my final year studying Information Systems at <span className="font-semibold text-slate-900 dark:text-white">Universitas Sembilanbelas November Kolaka</span> (GPA 3.69),
+            Currently in my final year studying Information Systems at <span className="font-semibold text-slate-900 dark:text-white">Universitas Sembilanbelas November Kolaka</span> (GPA 3.78),
             I specialize in the <span className="text-orange-500 font-bold">Laravel, PHP, Vue.js, and modern CSS</span> ecosystem.
             Through Skillance, I lead initiatives in designing, developing, and deploying robust software solutions for government agencies, private enterprises, and communities.
           </p>

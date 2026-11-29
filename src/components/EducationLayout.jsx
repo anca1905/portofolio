@@ -26,7 +26,7 @@ const EducationLayout = (props) => {
           {/* Universitas Sembilan Belas November Kolaka */}
           <Education
             title={"Universitas Sembilanbelas November Kolaka"}
-            description2={"Bachelor of Information Systems (GPA: 3.69 / 4.00) | 2022 - Present"}
+            description2={"Bachelor of Information Systems (GPA: 3.78 / 4.00) | 2022 - Present"}
             description={
               "Final year student focusing on Software Engineering, Database Management, and Web Technologies. Actively developing and deploying production-grade enterprise systems and public service web applications."
             }
