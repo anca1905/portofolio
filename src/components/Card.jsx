@@ -24,7 +24,7 @@ const Card = (props) => {
       className={`card card-compact bg-white dark:bg-neutral-900 w-72 my-2 ${classname} mx-auto shadow-lg hover:shadow-2xl border border-slate-200 dark:border-slate-800 transition-all duration-300`}
     >
       <figure className="bg-slate-100 dark:bg-neutral-800 overflow-hidden">
-        <img src={img} alt={title || "Project preview"} className="w-full h-44 object-cover" />
+        <img src={img} alt={title || "Project preview"} className="w-full h-auto object-cover" />
       </figure>
       <div className="relative card-body bg-white dark:bg-neutral-900 h-full rounded-b-2xl">
         <h2 className="card-title text-xl md:text-2xl text-slate-800 dark:text-white">{title}</h2>
