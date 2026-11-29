@@ -22,22 +22,20 @@ const About = () => {
           />
         </div>
         <div className="flex justify-center items-center font-light tracking-tight text-sm md:text-base text-slate-700 dark:text-neutral-300">
-          <p>
+          <p className="leading-relaxed">
             Hello, my name is{" "}
-            <span className="text-orange-500 font-bold">Muh Arsyad Ramsi</span>.
-            I am a passionate Web Developer specializing in the <span className="text-orange-500 font-bold">Laravel and Vue.js</span> ecosystem.
-            Currently applying my skills professionally at{" "}
-            <span className="text-orange-500 font-bold">Techno’s Studio Kendari</span>,
-            I focus on building robust backend architectures and seamless frontend interactions.
-            I believe that good code isn't just about function—it's about scalability and clean structure.
+            <span className="text-orange-500 font-bold">Muh Arsyad Ramsi</span> (often called <span className="font-semibold text-slate-900 dark:text-white">Anca</span>).
+            I am a passionate <span className="text-orange-500 font-bold">Fullstack Web Developer</span> and the <span className="text-orange-500 font-bold">Founder of Skillance.id</span>, based in Southeast Sulawesi.
+            Currently in my final year studying Information Systems at <span className="font-semibold text-slate-900 dark:text-white">Universitas Sembilanbelas November Kolaka</span> (GPA 3.69),
+            I specialize in the <span className="text-orange-500 font-bold">Laravel, PHP, Vue.js, and modern CSS</span> ecosystem.
+            Through Skillance, I lead initiatives in designing, developing, and deploying robust software solutions for government agencies, private enterprises, and communities.
           </p>
         </div>
         <div className="flex justify-center items-center font-light tracking-tight text-sm md:text-base text-slate-700 dark:text-neutral-300">
-          <p>
-            Beyond the syntax, I value <span className="text-orange-500 font-bold">collaboration and adaptability</span>.
-            Whether it's integrating modern tools to optimize workflows or solving complex bugs with a team,
-            I thrive in dynamic environments. My goal is to contribute to impactful projects that require
-            both technical precision and creative problem-solving.
+          <p className="leading-relaxed">
+            As an alumnus of the prestigious <span className="text-orange-500 font-bold">Pertukaran Mahasiswa Merdeka (PMM Batch 4) at Universitas Airlangga</span> and the DBS Foundation Coding Camp,
+            I unite solid technical expertise with leadership, agile project management, and rapid problem-solving.
+            Having shipped over <span className="text-orange-500 font-bold">10+ production-grade web systems</span>—ranging from local government public service portals to enterprise ERPs and regional cultural preservation platforms—I am dedicated to writing clean, maintainable code that creates lasting real-world value.
           </p>
         </div>
         <div>

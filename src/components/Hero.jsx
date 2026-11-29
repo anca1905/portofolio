@@ -11,17 +11,12 @@ const Hero = () => {
           MUH <span className="text-orange-500 tracking-wide font-normal">ARSYAD</span> RAMSI
         </h1>
 
-        {/* UPDATED: Headline lebih spesifik ke skill utama */}
-        <div className="my-2 font-bold tracking-wide text-slate-800 dark:text-neutral-200">
-          Junior Web Developer | Laravel & Vue.js Specialist
+        <div className="my-2 font-bold tracking-wide text-slate-800 dark:text-neutral-200 text-lg">
+          Fullstack Web Developer & Founder of <span className="text-orange-500">Skillance.id</span>
         </div>
 
-        {/* UPDATED: Deskripsi lebih padat & menjual */}
-        <div className="my-3 text-slate-700 dark:text-neutral-300 leading-relaxed">
-          Passionate about building scalable web applications with clean code.
-          Currently applying my skills in <b>Fullstack Development</b> to solve real-world problems
-          as an Intern at <b>Techno’s Studio</b>. I am dedicated to continuous learning
-          in backend engineering and system architecture.
+        <div className="my-3 text-slate-700 dark:text-neutral-300 leading-relaxed text-sm md:text-base">
+          Software Engineer & Tech Founder with proven expertise in architecting and deploying production-grade web systems. Experienced in shipping enterprise management platforms, government solutions (E-Gov), healthcare portals, and public services powered by the <b>Laravel, PHP, Vue.js, Tailwind CSS, and MySQL</b> ecosystem. Driven by clean architecture, high scalability, and measurable real-world impact.
         </div>
 
         <a href={myResume} download>
