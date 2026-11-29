@@ -5,6 +5,7 @@ import projectSimadun from "../images/portofolio/simadun.png";
 import projectAquiris from "../images/portofolio/aquiris.png";
 import projectLaporBombana from "../images/portofolio/lapor-bombana.png";
 import projectPortalDJL from "../images/portofolio/portal-djl.png";
+import projectSistemPakarKGB from "../images/portofolio/sistem-pakar-kgb.png";
 import portofolio from "../images/portofolio/portofolio.png";
 import javalearn from "../images/portofolio/javalearn.png";
 import absensi from "../images/portofolio/absensi.png";
@@ -134,6 +135,24 @@ const Portfolio = () => {
           link={"https://portal-djl.skillance.cloud/"}
           link_github={
             "https://github.com/anca1905/Sistem-Absensi-PT-DAMAI-JAYA-LESTARI"
+          }
+        />
+
+        {/* PROJECT 7: SISTEM PAKAR KGB */}
+        <Card
+          img={projectSistemPakarKGB}
+          title={"Sistem Pakar KGB"}
+          description={
+            "Expert system for early diagnosis of lymph node disorders (KGB) using Forward Chaining & Certainty Factor methods. Features interactive questionnaires and disease analysis."
+          }
+          icon={<FaLaravel className="text-red-600 text-2xl" />}
+          icon_2={<FaBootstrap className="text-purple-600 text-2xl" />}
+          icon_3={<FaJs className="text-yellow-400 text-2xl" />}
+          icon_4={<FaPhp className="text-indigo-500 text-2xl" />}
+          icon_5={<GrMysql className="text-blue-500 text-2xl" />}
+          link={"https://sri.skillance.my.id/"}
+          link_github={
+            "https://github.com/anca1905/sri-kelenjar_getah_bening"
           }
         />
 
