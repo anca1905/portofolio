@@ -8,6 +8,7 @@ import projectPortalDJL from "../images/portofolio/portal-djl.png";
 import projectSistemPakarKGB from "../images/portofolio/sistem-pakar-kgb.png";
 import projectKlinikGigi from "../images/portofolio/klinik-gigi.png";
 import projectKamusMoronene from "../images/portofolio/kamus-moronene.png";
+import projectCahayaTani from "../images/portofolio/cahaya-tani-poleang.png";
 import portofolio from "../images/portofolio/portofolio.png";
 import javalearn from "../images/portofolio/javalearn.png";
 import absensi from "../images/portofolio/absensi.png";
@@ -191,6 +192,24 @@ const Portfolio = () => {
           link={"https://kamusmoronene.id/"}
           link_github={
             "https://github.com/anca1905/kamus-moronene"
+          }
+        />
+
+        {/* PROJECT 10: CTP FINANCE */}
+        <Card
+          img={projectCahayaTani}
+          title={"CTP Finance (Cahaya Tani)"}
+          description={
+            "Web-based financial management system for UMKM Cahaya Tani Poleang. Features real-time cash flow tracking, sales and purchasing (HPP) records, and profit & loss analytics dashboard."
+          }
+          icon={<TiHtml5 className="text-orange-500 text-2xl" />}
+          icon_2={<FaBootstrap className="text-purple-600 text-2xl" />}
+          icon_3={<FaJs className="text-yellow-400 text-2xl" />}
+          icon_4={<FaPhp className="text-indigo-500 text-2xl" />}
+          icon_5={<GrMysql className="text-blue-500 text-2xl" />}
+          link={"https://sistem-ctp.skillance.cloud/"}
+          link_github={
+            "https://github.com/anca1905/CPT-Finance-Cahaya-Tani-Poleang"
           }
         />
 
