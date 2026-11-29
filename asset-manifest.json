@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portofolio/static/css/main.a69ee0a5.css",
-    "main.js": "/portofolio/static/js/main.a1ae7491.js",
+    "main.js": "/portofolio/static/js/main.314a3112.js",
     "static/js/453.86b2f617.chunk.js": "/portofolio/static/js/453.86b2f617.chunk.js",
     "static/media/image-1.jpg": "/portofolio/static/media/image-1.efbad84c51d784f3184f.jpg",
     "static/media/maxcell.png": "/portofolio/static/media/maxcell.5c998720150808a53073.png",
@@ -11,6 +11,7 @@
     "static/media/simadun.png": "/portofolio/static/media/simadun.a7799e1532b47e8854de.png",
     "static/media/siap-konkep.png": "/portofolio/static/media/siap-konkep.c0c7dc185d5722efab82.png",
     "static/media/image-2.jpg": "/portofolio/static/media/image-2.d1ff635a064f70e25516.jpg",
+    "static/media/kamus-moronene.png": "/portofolio/static/media/kamus-moronene.6c0647b812dd5b286c8b.png",
     "static/media/lapor-bombana.png": "/portofolio/static/media/lapor-bombana.d4b7edcf4ddcf6bf71b5.png",
     "static/media/sistem-pakar-kgb.png": "/portofolio/static/media/sistem-pakar-kgb.db9fc38bb3b655262125.png",
     "static/media/aquiris.png": "/portofolio/static/media/aquiris.ae8d42ddba0f8b22e796.png",
@@ -32,11 +33,11 @@
     "static/media/profile.jpeg": "/portofolio/static/media/profile.32639c865a7b673de367.jpeg",
     "index.html": "/portofolio/index.html",
     "main.a69ee0a5.css.map": "/portofolio/static/css/main.a69ee0a5.css.map",
-    "main.a1ae7491.js.map": "/portofolio/static/js/main.a1ae7491.js.map",
+    "main.314a3112.js.map": "/portofolio/static/js/main.314a3112.js.map",
     "453.86b2f617.chunk.js.map": "/portofolio/static/js/453.86b2f617.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.a69ee0a5.css",
-    "static/js/main.a1ae7491.js"
+    "static/js/main.314a3112.js"
   ]
 }
