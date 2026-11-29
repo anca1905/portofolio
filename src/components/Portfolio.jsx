@@ -9,6 +9,7 @@ import projectSistemPakarKGB from "../images/portofolio/sistem-pakar-kgb.png";
 import projectKlinikGigi from "../images/portofolio/klinik-gigi.png";
 import projectKamusMoronene from "../images/portofolio/kamus-moronene.png";
 import projectCahayaTani from "../images/portofolio/cahaya-tani-poleang.png";
+import projectSMPN2Tanggetada from "../images/portofolio/smpn2-tanggetada.png";
 import portofolio from "../images/portofolio/portofolio.png";
 import javalearn from "../images/portofolio/javalearn.png";
 import absensi from "../images/portofolio/absensi.png";
@@ -211,6 +212,21 @@ const Portfolio = () => {
           link_github={
             "https://github.com/anca1905/CPT-Finance-Cahaya-Tani-Poleang"
           }
+        />
+
+        {/* PROJECT 11: SMPN 2 TANGGETADA */}
+        <Card
+          img={projectSMPN2Tanggetada}
+          title={"SMPN 2 Tanggetada"}
+          description={
+            "Official school website and academic administration portal for SMP Negeri 2 Tanggetada. Features institutional profile, multi-role staff and teacher login, and student management."
+          }
+          icon={<FaLaravel className="text-red-600 text-2xl" />}
+          icon_2={<RiTailwindCssFill className="text-cyan-400 text-2xl" />}
+          icon_3={<FaJs className="text-yellow-400 text-2xl" />}
+          icon_4={<FaPhp className="text-indigo-500 text-2xl" />}
+          icon_5={<GrMysql className="text-blue-500 text-2xl" />}
+          link={"https://smpn2tanggetada.sch.id/"}
         />
 
         <Card
