@@ -43,9 +43,9 @@ const Portfolio = () => {
         {/* PROJECT 1: MAXCELL */}
         <Card
           img={projectMaxcell}
-          title={"Maxcell Official Website"}
+          title={"Maxcell Depo Teknik & Bangunan"}
           description={
-            "Optimized the biggest building depot website in Sulawesi. Tasks included debugging, improving Product Detail UI, revamping Search functionality for speed, and refactoring the Navbar/Footer for better UX."
+            "Website maintenance and feature optimization for Maxcell during internship at Techno's Studio Kendari. Tasks included bug fixing, improving Product Detail UI, optimizing search performance, and refactoring navbar/footer responsiveness."
           }
           // Tech Stack (Disesuaikan dengan maintenance frontend/backend)
           icon={<FaLaravel className="text-red-600 text-2xl" />}
