@@ -3,6 +3,7 @@ import projectMaxcell from "../images/portofolio/maxcell.png"; // Ganti nama fil
 import projectSiap from "../images/portofolio/siap-konkep.png"; // Ganti nama file 7.png jadi siap-konkep.png
 import projectSimadun from "../images/portofolio/simadun.png";
 import projectAquiris from "../images/portofolio/aquiris.png";
+import projectLaporBombana from "../images/portofolio/lapor-bombana.png";
 import portofolio from "../images/portofolio/portofolio.png";
 import javalearn from "../images/portofolio/javalearn.png";
 import absensi from "../images/portofolio/absensi.png";
@@ -97,6 +98,24 @@ const Portfolio = () => {
           icon_4={<FaPhp className="text-indigo-500 text-2xl" />}
           icon_5={<GrMysql className="text-blue-500 text-2xl" />}
           link={"https://aquiris.skillance.cloud/"}
+        />
+
+        {/* PROJECT 5: LAPOR BOMBANA */}
+        <Card
+          img={projectLaporBombana}
+          title={"LAPOR Bombana (E-Gov)"}
+          description={
+            "Developed a public aspiration and grievance reporting web system for the Bombana Regency Government. Features report submission, geolocation checks, and district statistics dashboard."
+          }
+          icon={<TiHtml5 className="text-orange-500 text-2xl" />}
+          icon_2={<FaBootstrap className="text-purple-600 text-2xl" />}
+          icon_3={<FaJs className="text-yellow-400 text-2xl" />}
+          icon_4={<FaPhp className="text-indigo-500 text-2xl" />}
+          icon_5={<GrMysql className="text-blue-500 text-2xl" />}
+          link={"https://lptbombana.skillance.cloud/"}
+          link_github={
+            "https://github.com/anca1905/Layanan-Aspirasi-dan-Pengaduan-Online-Rakyat"
+          }
         />
 
         <Card
