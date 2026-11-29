@@ -6,6 +6,7 @@ import projectAquiris from "../images/portofolio/aquiris.png";
 import projectLaporBombana from "../images/portofolio/lapor-bombana.png";
 import projectPortalDJL from "../images/portofolio/portal-djl.png";
 import projectSistemPakarKGB from "../images/portofolio/sistem-pakar-kgb.png";
+import projectKlinikGigi from "../images/portofolio/klinik-gigi.png";
 import portofolio from "../images/portofolio/portofolio.png";
 import javalearn from "../images/portofolio/javalearn.png";
 import absensi from "../images/portofolio/absensi.png";
@@ -153,6 +154,24 @@ const Portfolio = () => {
           link={"https://sri.skillance.my.id/"}
           link_github={
             "https://github.com/anca1905/sri-kelenjar_getah_bening"
+          }
+        />
+
+        {/* PROJECT 8: KLINIK GIGI ANGGERAJA */}
+        <Card
+          img={projectKlinikGigi}
+          title={"Klinik Gigi Anggeraja"}
+          description={
+            "Dental clinic information and online appointment booking system for Klinik Gigi Anggeraja. Features real-time queue tracking, patient medical records, and WhatsApp notification bot."
+          }
+          icon={<TiHtml5 className="text-orange-500 text-2xl" />}
+          icon_2={<FaCss3Alt className="text-blue-500 text-2xl" />}
+          icon_3={<FaJs className="text-yellow-400 text-2xl" />}
+          icon_4={<FaPhp className="text-indigo-500 text-2xl" />}
+          icon_5={<GrMysql className="text-blue-500 text-2xl" />}
+          link={"https://sigigi.skillance.cloud/"}
+          link_github={
+            "https://github.com/anca1905/Sistem-Informasi-Klinik-Gigi-Kecamatan-Anggeraja-"
           }
         />
 
