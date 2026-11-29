@@ -7,6 +7,7 @@ import projectLaporBombana from "../images/portofolio/lapor-bombana.png";
 import projectPortalDJL from "../images/portofolio/portal-djl.png";
 import projectSistemPakarKGB from "../images/portofolio/sistem-pakar-kgb.png";
 import projectKlinikGigi from "../images/portofolio/klinik-gigi.png";
+import projectKamusMoronene from "../images/portofolio/kamus-moronene.png";
 import portofolio from "../images/portofolio/portofolio.png";
 import javalearn from "../images/portofolio/javalearn.png";
 import absensi from "../images/portofolio/absensi.png";
@@ -172,6 +173,24 @@ const Portfolio = () => {
           link={"https://sigigi.skillance.cloud/"}
           link_github={
             "https://github.com/anca1905/Sistem-Informasi-Klinik-Gigi-Kecamatan-Anggeraja-"
+          }
+        />
+
+        {/* PROJECT 9: KAMUS DIGITAL MORONENE */}
+        <Card
+          img={projectKamusMoronene}
+          title={"Kamus Digital Moronene"}
+          description={
+            "Digital dictionary web platform dedicated to preserving the Moronene indigenous language. Features bilingual search, vocabulary categorization, audio pronunciation, and admin CMS."
+          }
+          icon={<TiHtml5 className="text-orange-500 text-2xl" />}
+          icon_2={<FaCss3Alt className="text-blue-500 text-2xl" />}
+          icon_3={<FaJs className="text-yellow-400 text-2xl" />}
+          icon_4={<FaPhp className="text-indigo-500 text-2xl" />}
+          icon_5={<GrMysql className="text-blue-500 text-2xl" />}
+          link={"https://kamusmoronene.id/"}
+          link_github={
+            "https://github.com/anca1905/kamus-moronene"
           }
         />
 
