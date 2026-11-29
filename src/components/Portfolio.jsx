@@ -4,6 +4,7 @@ import projectSiap from "../images/portofolio/siap-konkep.png"; // Ganti nama fi
 import projectSimadun from "../images/portofolio/simadun.png";
 import projectAquiris from "../images/portofolio/aquiris.png";
 import projectLaporBombana from "../images/portofolio/lapor-bombana.png";
+import projectPortalDJL from "../images/portofolio/portal-djl.png";
 import portofolio from "../images/portofolio/portofolio.png";
 import javalearn from "../images/portofolio/javalearn.png";
 import absensi from "../images/portofolio/absensi.png";
@@ -115,6 +116,24 @@ const Portfolio = () => {
           link={"https://lptbombana.skillance.cloud/"}
           link_github={
             "https://github.com/anca1905/Layanan-Aspirasi-dan-Pengaduan-Online-Rakyat"
+          }
+        />
+
+        {/* PROJECT 6: SISTEM ABSENSI PT DJL */}
+        <Card
+          img={projectPortalDJL}
+          title={"Sistem Absensi PT DJL"}
+          description={
+            "Enterprise employee attendance and payroll management system for PT Damai Jaya Lestari. Features QR Code scanner, WhatsApp bot integration, and multi-role administrative dashboards."
+          }
+          icon={<TiHtml5 className="text-orange-500 text-2xl" />}
+          icon_2={<FaBootstrap className="text-purple-600 text-2xl" />}
+          icon_3={<FaJs className="text-yellow-400 text-2xl" />}
+          icon_4={<FaPhp className="text-indigo-500 text-2xl" />}
+          icon_5={<GrMysql className="text-blue-500 text-2xl" />}
+          link={"https://portal-djl.skillance.cloud/"}
+          link_github={
+            "https://github.com/anca1905/Sistem-Absensi-PT-DAMAI-JAYA-LESTARI"
           }
         />
 
